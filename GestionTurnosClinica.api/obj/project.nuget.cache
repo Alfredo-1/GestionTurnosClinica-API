@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "yhrO0ggMHEg=",
+  "success": true,
+  "projectFilePath": "E:\\Proyecto\\GestionTurnosClinica-API\\GestionTurnosClinica.api\\GestionTurnosClinica.api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KillerBee\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.8\\microsoft.aspnetcore.openapi.10.0.8.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\microsoft.data.sqlite\\11.0.1\\microsoft.data.sqlite.11.0.1.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\microsoft.data.sqlite.core\\11.0.1\\microsoft.data.sqlite.core.11.0.1.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\sqlite\\3.53.4\\sqlite.3.53.4.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\3.0.5\\sqlitepclraw.bundle_e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\sqlitepclraw.config.e_sqlite3\\3.0.5\\sqlitepclraw.config.e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\sqlitepclraw.core\\3.0.5\\sqlitepclraw.core.3.0.5.nupkg.sha512",
+    "C:\\Users\\KillerBee\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\3.0.5\\sqlitepclraw.provider.e_sqlite3.3.0.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "El paquete \"Microsoft.OpenApi\" 2.0.0 tiene una vulnerabilidad de gravedad alta conocida, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "E:\\Proyecto\\GestionTurnosClinica-API\\GestionTurnosClinica.api\\GestionTurnosClinica.api.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Proyecto\\GestionTurnosClinica-API\\GestionTurnosClinica.api\\GestionTurnosClinica.api.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
