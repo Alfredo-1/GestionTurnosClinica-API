@@ -1,12 +1,22 @@
+using Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
+
+// Obtención e inyección de la cadena de conexión encapsulada en un tipo propio
+var cadena = builder.Configuration.GetConnectionString("SqliteConnectionString")!;
+builder.Services.AddSingleton(new ConexionDb(cadena));
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+// Crea clinica.db y ejecuta estructura.sql si las tablas no existen
+DbInitializer.Initialize(cadena);
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
