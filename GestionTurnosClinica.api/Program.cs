@@ -12,6 +12,14 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
+    //habilita swagger UI apuntando a la especificacion nativa
+    app.UseSwaggerUI(options => 
+    { 
+        options.SwaggerEndpoint("/openapi/v1.json", "Mi API v1"); 
+        options.RoutePrefix = "swagger"; // Disponible en /swagger 
+    });
+    //redirige automaticamente de "/" a "/swagger"
+    app.MapGet("/", () => Results.Redirect("/swagger"));
 }
 
 app.UseHttpsRedirection();
