@@ -1,4 +1,6 @@
 using Data;
+using Repositorio;
+using Interface;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -9,6 +11,8 @@ builder.Services.AddControllers();
 // Obtención e inyección de la cadena de conexión encapsulada en un tipo propio
 var cadena = builder.Configuration.GetConnectionString("SqliteConnectionString")!;
 builder.Services.AddSingleton(new ConexionDb(cadena));
+//Registro de inyeccion de dependencias para los repositorios
+builder.Services.AddScoped<IPacienteRepository, PacienteRepository>();
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
