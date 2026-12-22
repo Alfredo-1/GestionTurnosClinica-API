@@ -13,6 +13,7 @@ var cadena = builder.Configuration.GetConnectionString("SqliteConnectionString")
 builder.Services.AddSingleton(new ConexionDb(cadena));
 //Registro de inyeccion de dependencias para los repositorios
 builder.Services.AddScoped<IPacienteRepository, PacienteRepository>();
+builder.Services.AddScoped<IMedicoRepository, MedicoRepository>();
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
